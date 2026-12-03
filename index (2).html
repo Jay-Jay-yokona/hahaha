@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="tl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco-Inclusive Wellness Tourism Campaign Portfolio | CSBN</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Chart.js for Survey Visualizations -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Fraunces for Editorial Eco-Luxury Feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Fraunces"', 'serif'],
+          },
+          colors: {
+            forest: {
+              50: '#f2f7f4',
+              100: '#dfece4',
+              200: '#c0d9ca',
+              300: '#95bea7',
+              400: '#659d80',
+              500: '#428062',
+              600: '#30654c',
+              700: '#27513e',
+              800: '#214133',
+              900: '#1b362b',
+              950: '#0f1f19',
+            },
+            sand: {
+              50: '#fcfbf9',
+              100: '#f7f4ee',
+              200: '#ede6d8',
+              300: '#dfd2bb',
+            },
+            terracotta: {
+              500: '#d96b43',
+              600: '#c2542e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom subtle animations and scrollbar */
+    body {
+      background-color: #fcfbf9;
+      color: #1b362b;
+    }
+    .glass-nav {
+      background: rgba(252, 251, 249, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .chart-wrapper {
+      position: relative;
+      width: 100%;
+      height: 260px;
+    }
+    .chart-wrapper-tall {
+      position: relative;
+      width: 100%;
+      height: 310px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-forest-200 selection:text-forest-950">
+
+  <!-- Top Institutional Banner -->
+  <div class="bg-forest-950 text-sand-100 text-xs py-2.5 px-4 border-b border-forest-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-forest-600 text-white font-serif font-bold text-xs">C</span>
+        <span class="font-semibold tracking-wide">COLEGIO DE SAN BARTOLOME DE NOVALICHES, INC.</span>
+      </div>
+      <div class="text-forest-200">
+        TERM #2 • Interdisciplinary Performance Task (eyyyyyy)
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 glass-nav border-b border-sand-200 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#overview" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-forest-700 text-white flex items-center justify-center shadow-sm group-hover:bg-forest-600 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif font-bold text-lg text-forest-900 leading-none block">EcoWellness PH</span>
+            <span class="text-[11px] font-medium text-forest-600 tracking-wider uppercase">ewan</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <a href="#overview" class="px-3 py-2 rounded-lg text-sm font-medium text-forest-800 hover:bg-forest-100/70 transition">Overview</a>
+          <a href="#survey" class="px-3 py-2 rounded-lg text-sm font-medium text-forest-800 hover:bg-forest-100/70 transition">1. Survey & Infographic</a>
+          <a href="#advocacy" class="px-3 py-2 rounded-lg text-sm font-medium text-forest-800 hover:bg-forest-100/70 transition">2. Advocacy (AP)</a>
+          <a href="#wellness" class="px-3 py-2 rounded-lg text-sm font-medium text-forest-800 hover:bg-forest-100/70 transition">3. Wellness (PE)</a>
+          <a href="#commercial" class="px-3 py-2 rounded-lg text-sm font-medium text-forest-800 hover:bg-forest-100/70 transition">4. Video & Tour (TLE)</a>
+          <a href="#climate" class="px-3 py-2 rounded-lg text-sm font-medium text-forest-800 hover:bg-forest-100/70 transition">5. Sustainability (Science)</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-xl text-forest-800 hover:bg-forest-100 focus:outline-none" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-sand-50 border-b border-sand-200 px-4 pt-2 pb-4 space-y-1">
+      <a href="#overview" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-forest-900 hover:bg-forest-100">Overview & GRASPS</a>
+      <a href="#survey" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-forest-900 hover:bg-forest-100">1. Survey Results & Infographic (Filipino/Math)</a>
+      <a href="#advocacy" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-forest-900 hover:bg-forest-100">2. Inclusive Citizenship Advocacy (AP)</a>
+      <a href="#wellness" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-forest-900 hover:bg-forest-100">3. Wellness & Traditional Dance (PE & Health)</a>
+      <a href="#commercial" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-forest-900 hover:bg-forest-100">4. Commercial Video & Tour Plan (TLE)</a>
+      <a href="#climate" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-forest-900 hover:bg-forest-100">5. Climate Change & Action Plan (Science)</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION & GRASPS OVERVIEW -->
+  <section id="overview" class="relative overflow-hidden bg-gradient-to-b from-forest-900 via-forest-800 to-forest-900 text-white py-16 sm:py-24">
+    <!-- Decorative Organic Shapes -->
+    <div class="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 rounded-full bg-forest-600/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 -ml-24 -mb-24 w-96 h-96 rounded-full bg-terracotta-500/15 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-700/80 border border-forest-500/40 text-forest-100 text-xs font-semibold tracking-wider uppercase mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Tourism yis
+        </div>
+        <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight text-sand-50 mb-6">
+          Eco-Inclusive Wellness Tourism Website yesyes
+        </h1>
+        <p class="text-base sm:text-lg text-forest-100/90 leading-relaxed mb-8">
+          blablabalbalblablabbala
+        </p>
+
+        <div class="flex flex-wrap gap-3">
+          <a href="#commercial" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm shadow-lg shadow-black/20 transition">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/></svg>
+            Panoorin ang Commercial Video
+          </a>
+          <a href="#survey" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition">
+            Suriin ang Survey Data
+          </a>
+        </div>
+      </div>
+
+      <!-- GRASPS Framework Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-14">
+        <div class="bg-forest-950/60 border border-forest-700/60 rounded-2xl p-5 backdrop-blur-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">G — Goal (Layunin)</div>
+          <h3 class="font-serif font-bold text-lg text-white mb-2">Sustainable & Inclusive Tourism</h3>
+          <p class="text-sm text-forest-200 leading-relaxed">
+            Makabuo ng website na nagsusulong ng responsableng turismo, aktibong pamumuhay, paggalang sa pagkakaiba-iba, at pangangalaga sa likas na yaman gamit ang datos at pananaliksik.
+          </p>
+        </div>
+
+        <div class="bg-forest-950/60 border border-forest-700/60 rounded-2xl p-5 backdrop-blur-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">R — Role (Tungkulin)</div>
+          <h3 class="font-serif font-bold text-lg text-white mb-2">Tourism & Eco-Ambassadors</h3>
+          <p class="text-sm text-forest-200 leading-relaxed">
+            Bilang mga Tourism at Environmental Ambassadors, itinataguyod namin ang lokal na destinasyon bilang isang ligtas, inklusibo, malusog, at environment-friendly na pook-pasyalan.
+          </p>
+        </div>
+
+        <div class="bg-forest-950/60 border border-forest-700/60 rounded-2xl p-5 backdrop-blur-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">A — Audience (Manonood)</div>
+          <h3 class="font-serif font-bold text-lg text-white mb-2">Para sa Buong Komunidad</h3>
+          <p class="text-sm text-forest-200 leading-relaxed">
+            Nakalaan para sa mga mag-aaral, guro, magulang, opisyal ng pamahalaang lokal (LGU), lokal at dayuhang turista, at lahat ng kasapi ng komunidad.
+          </p>
+        </div>
+
+        <div class="bg-forest-950/60 border border-forest-700/60 rounded-2xl p-5 backdrop-blur-sm">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">S — Situation (Sitwasyon)</div>
+          <h3 class="font-serif font-bold text-lg text-white mb-2">Tugon sa Climate Change</h3>
+          <p class="text-sm text-forest-200 leading-relaxed">
+            Sa gitna ng pagbaha, polusyon, at pagkasira ng kalikasan dulot ng climate change, pinagsasama namin ang kalikasan, kalusugan, at pagkakapantay-pantay sa turismo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: SURVEY RESULTS & INFOGRAPHIC (FILIPINO AT MATH) -->
+  <section id="survey" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="inline-block px-3 py-1 rounded-full bg-forest-100 text-forest-800 text-xs font-bold uppercase tracking-wider mb-3">
+          Bahagi 1 • Filipino at Math
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-950">
+          Survey Results & Data Infographic
+        </h2>
+        <p class="text-forest-700 mt-2 max-w-2xl">
+          Resulta mula sa <strong>respondents</strong> ng sarbey na <em>"A Survey about Climate"</em>—sinusuri ang karanasan sa paglalakbay, kamalayan sa climate change, paggalang sa kasarian, at mga gawaing makakalikasan.
+        </p>
+      </div>
+    </div>
+
+    <!-- VISUAL INFOGRAPHIC BANNER -->
+    <div class="bg-forest-900 text-white rounded-3xl p-6 sm:p-10 mb-12 shadow-xl relative overflow-hidden">
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border-b border-forest-700/70 pb-8 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Executive Infographic Summary</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-1">Pangunahing Natuklasan sa Sarbey</h3>
+        </div>
+        <p class="text-sm text-forest-200 max-w-xl">
+          Ipinapakita ng datos ang malakas na suporta ng mga manlalakbay para sa inklusibong turismo at pangangalaga sa kalikasan, kasabay ng malinaw na epekto ng polusyon at pagbabago ng klima.
+        </p>
+      </div>
+
+      <!-- 4 Key Infographic Metrics -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+        <div class="bg-forest-800/80 border border-forest-700 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-serif font-bold text-emerald-400">100%</div>
+          <div class="text-sm font-semibold text-white mt-1">Paggalang sa Lahat ng Kasarian</div>
+          <p class="text-xs text-forest-200 mt-2">lahat ng 17 kalahok ay sumasang-ayon na dapat igalang ng industriya ng turismo ang lahat anuman ang kasarian o identidad.</p>
+        </div>
+
+        <div class="bg-forest-800/80 border border-forest-700 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-serif font-bold text-amber-400">88.2%</div>
+          <div class="text-sm font-semibold text-white mt-1">Eco-Friendly Habits</div>
+          <p class="text-xs text-forest-200 mt-2">15 sa 17 ang naghihiwalay ng basura (waste segregation) at nagdadala ng refillable/reusable items habang naglalakbay.</p>
+        </div>
+
+        <div class="bg-forest-800/80 border border-forest-700 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-serif font-bold text-terracotta-500">52.9%</div>
+          <div class="text-sm font-semibold text-white mt-1">Polusyon sa Hangin</div>
+          <p class="text-xs text-forest-200 mt-2">Air Pollution ang pangunahing suliraning naranasan ng mga turista (9/17), na sinundan ng Water Pollution (23.5%).</p>
+        </div>
+
+        <div class="bg-forest-800/80 border border-forest-700 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-serif font-bold text-sky-300">70.6%</div>
+          <div class="text-sm font-semibold text-white mt-1">Kultura at Aktibong Turismo</div>
+          <p class="text-xs text-forest-200 mt-2">Curiosity (70.6%), pagtuklas ng tradisyon (58.8%), at hiking/mountaineering (41.2%) ang pangunahing hinahanap ng turista.</p>
+        </div>
+      </div>
+
+      <!-- Maikling Interpretasyon ng Datos (Filipino) -->
+      <div class="bg-forest-950/70 border border-forest-700/80 rounded-2xl p-6">
+        <h4 class="font-serif font-bold text-lg text-emerald-300 mb-3 flex items-center gap-2">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Maikling Interpretasyon ng Datos (Filipino)
+        </h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-forest-100 leading-relaxed">
+          <p>
+            <strong>1. Paboritong Pasyalan at Gawaing Pampalusog:</strong> Bagama't <strong>76.5%</strong> ang hindi pa nakakalabas ng Pilipinas patungo sa ibang bansa sa Timog-Silangang Asya, malaki ang interes ng mga kalahok sa lokal na <em>attractions</em> (52.9%) at <em>pagkain</em> (23.5%). Pinahahalagahan nila ang <strong>aesthetics/looks (64.7%)</strong>, <strong>kasaysayan (52.9%)</strong>, at aktibong gawain gaya ng <strong>hiking/mountaineering (41.2%)</strong> at <strong>sports (35.3%)</strong>.
+          </p>
+          <p>
+            <strong>2. Kamalayan sa Climate Change at Paggalang sa Kasarian:</strong> Halos lahat ng sumagot sa open-ended question ay nagpatunay na ang <em>climate change</em> ang nagpapalala sa matinding ulan, bagyo, at init na nakakaapekto sa kanilang biyahe (47.1% ang nagsabing katamtamang naapektuhan ng polusyon ang karanasan nila). Kasabay nito, <strong>82.4%</strong> ang lubos na sumasang-ayon (5/5) at <strong>100%</strong> ang naniniwala na dapat pantay at magalang ang pagtrato sa LGBTQIPA+ at sa lahat ng turista.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Filter Tabs for Interactive Charts -->
+    <div class="flex flex-wrap items-center gap-2 mb-8">
+      <button onclick="filterCharts('all')" class="chart-tab active-tab px-4 py-2 rounded-xl text-sm font-semibold bg-forest-800 text-white transition" data-filter="all">
+        Lahat ng Tsart (12 Charts)
+      </button>
+      <button onclick="filterCharts('tourism')" class="chart-tab px-4 py-2 rounded-xl text-sm font-semibold bg-sand-100 text-forest-800 hover:bg-forest-100 transition" data-filter="tourism">
+        Tourism & Activities
+      </button>
+      <button onclick="filterCharts('gender')" class="chart-tab px-4 py-2 rounded-xl text-sm font-semibold bg-sand-100 text-forest-800 hover:bg-forest-100 transition" data-filter="gender">
+        Gender Inclusivity
+      </button>
+      <button onclick="filterCharts('climate')" class="chart-tab px-4 py-2 rounded-xl text-sm font-semibold bg-sand-100 text-forest-800 hover:bg-forest-100 transition" data-filter="climate">
+        Climate & Pollution
+      </button>
+      <button onclick="filterCharts('eco')" class="chart-tab px-4 py-2 rounded-xl text-sm font-semibold bg-sand-100 text-forest-800 hover:bg-forest-100 transition" data-filter="eco">
+        Eco-Friendly Practices
+      </button>
+    </div>
+
+    <!-- INTERACTIVE CHARTS GRID -->
+    <div id="chartsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Chart 1: SEA Travel (Pie) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="tourism">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-forest-600">Tourism Experiences • Pie Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Have you ever travelled to another country within Southeast Asia outside of the Philippines?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartSeaTravel"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 2: Travel Interests (Pie) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="tourism">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-forest-600">Tourism Experiences • Pie Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">When travelling to the country, what are the things that would interest you the most there?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartTravelInterests"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 3: Attraction Characteristics (Horizontal Bar) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="tourism">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-forest-600">Tourism Experiences • Bar Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Characteristics of attractions that gained your interest:</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartAttractionChars"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 4: Travel Activities (Horizontal Bar) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="tourism">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-forest-600">Wellness & Activities • Bar Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Travel activities that intrigued you to explore or participate in:</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartTravelActivities"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 5: Met LGBTQIPA+ (Pie) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="gender">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Gender Inclusivity • Pie Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Have you ever met someone who is part of the LGBTQIPA+ community during tourism experiences?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartLgbtqMet"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 6: Tourism Enjoyed Regardless of Gender (Bar 1-5) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="gender">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Gender Inclusivity • Bar Graph (1–5 Scale)</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Do you agree that tourism should be enjoyed by anybody regardless of gender or identity?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartGenderAgree"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 7: Staff Respect All Tourists (Pie) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="gender">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Gender Inclusivity • Pie Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Should the tourism industry respect all tourists regardless of gender, identity, or sex?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartStaffRespect"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 8: Weather Experienced (Horizontal Bar) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="climate">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Climate & Weather • Bar Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">What type of weather did you experience while travelling?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartWeatherType"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 9: Weather Impact Scale (Bar 1-5) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="climate">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Climate & Weather • Bar Graph (1–5 Scale)</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">How much did these weather conditions affect your travelling experience?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartWeatherImpact"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 10: Prominent Pollution (Pie) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="climate">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Pollution Awareness • Pie Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Over the course of your travelling experiences, which form of pollution was most prominent?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartPollutionType"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 11: Pollution Impact Scale (Bar 1-5) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="climate">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Pollution Awareness • Bar Graph (1–5 Scale)</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">How did pollution affect your travelling experience?</h3>
+        <div class="chart-wrapper">
+          <canvas id="chartPollutionImpact"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 12: Eco-Friendly Practices (Horizontal Bar) -->
+      <div class="chart-card bg-white border border-sand-200 rounded-2xl p-6 shadow-sm" data-category="eco">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Sustainability • Bar Graph</span>
+          <span class="text-xs text-forest-500">17 responses</span>
+        </div>
+        <h3 class="font-semibold text-forest-950 text-base mb-4">Environmentally friendly practices followed while travelling:</h3>
+        <div class="chart-wrapper-tall">
+          <canvas id="chartEcoPractices"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2: ADVOCACY FOR INCLUSIVE & RESPONSIBLE CITIZENSHIP (AP) -->
+  <section id="advocacy" class="py-16 sm:py-24 bg-sand-100 border-y border-sand-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-terracotta-500/15 text-terracotta-600 text-xs font-bold uppercase tracking-wider mb-3">
+          Bahagi 2 • Araling Panlipunan (AP)
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-950">
+          Advocacy for Inclusive & Responsible Citizenship
+        </h2>
+        <p class="text-forest-700 mt-3 leading-relaxed">
+          blablablabla
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Pillar 1 -->
+        <div class="bg-white rounded-3xl p-7 border border-sand-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest-950 mb-2">Paggalang at Pagtanggap sa Iba't Ibang Kasarian</h3>
+          <p class="text-sm text-forest-700 leading-relaxed mb-4">
+            Pagtataguyod ng <strong>Safe Spaces</strong> sa lahat ng pasyalan, hotel, at transportasyon. Walang diskriminasyon laban sa LGBTQIPA+ community—lahat ng bisita at manggagawa ay tinatrato nang may dignidad at respeto.
+          </p>
+          <div class="text-xs font-semibold text-rose-700 bg-rose-50 px-3 py-2 rounded-xl">
+            Inisyatiba: Gender-Sensitivity Training para sa mga Tour Guides at Frontliners
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-white rounded-3xl p-7 border border-sand-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest-950 mb-2">Pagkakapantay-pantay (Equality & Accessibility)</h3>
+          <p class="text-sm text-forest-700 leading-relaxed mb-4">
+            Pagbibigay ng patas na oportunidad sa kababaihan, katutubo (Indigenous Peoples), persons with disabilities (PWDs), at senior citizens upang makilahok at makinabang sa kita ng lokal na turismo.
+          </p>
+          <div class="text-xs font-semibold text-amber-800 bg-amber-50 px-3 py-2 rounded-xl">
+            Inisyatiba: Barrier-free Eco-Trails at Fair-Trade Souvenir Cooperatives
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-white rounded-3xl p-7 border border-sand-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest-950 mb-2">Responsableng Pakikilahok sa Usaping Panlipunan at Pampolitika</h3>
+          <p class="text-sm text-forest-700 leading-relaxed mb-4">
+            Pagsuporta sa mga ordinansa ng pamahalaang lokal (LGU) na nagbabawal sa single-use plastics, nagtatakda ng carrying capacity sa mga pasyalan, at nagbabantay laban sa ilegal na pagtotroso o polusyon.
+          </p>
+          <div class="text-xs font-semibold text-sky-800 bg-sky-50 px-3 py-2 rounded-xl">
+            Inisyatiba: Youth Eco-Policy Dialogues at Citizen Reporting sa LGU
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="bg-white rounded-3xl p-7 border border-sand-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest-950 mb-2">Aktibong Pakikilahok sa Pangangalaga ng Komunidad</h3>
+          <p class="text-sm text-forest-700 leading-relaxed mb-4">
+            Bayanihan sa paglilinis ng mga daluyan ng tubig, pagtatanim ng mga katutubong puno (reforestation), at pagtuturo sa mga turista ng prinsipyong <em>"Leave No Trace"</em>.
+          </p>
+          <div class="text-xs font-semibold text-emerald-800 bg-emerald-50 px-3 py-2 rounded-xl">
+            Inisyatiba: Weekly Community Clean-Up Drives at Eco-Volunteerism
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: WELLNESS AND ACTIVE LIVING ACTIVITY (PE & HEALTH) -->
+  <section id="wellness" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+      <div class="max-w-2xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-forest-100 text-forest-800 text-xs font-bold uppercase tracking-wider mb-3">
+          Bahagi 3 • PE & Health
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-950">
+          Wellness & Active Living: Tradisyunal na Sayaw sa Turismo
+        </h2>
+        <p class="text-forest-700 mt-3 leading-relaxed">
+          Isinasama namin ang mga katutubong sayaw ng Pilipinas bilang bahagi ng <strong>Eco-Wellness Tourism Package</strong> upang mapaunlad ang pisikal na kalusugan, aktibong pamumuhay, at pagkakaisa ng komunidad.
+        </p>
+      </div>
+      <div class="flex gap-3">
+        <span class="px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+          ♥ Cardiovascular Fitness
+        </span>
+        <span class="px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold">
+          ⚡ Agility & Balance
+        </span>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Dance: Video -->
+      <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-sm flex flex-col">
+        <div class="bg-gradient-to-r from-forest-800 to-forest-700 p-6 text-white">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-300 mb-1">blablabla</div>
+          <h3 class="font-serif text-2xl font-bold">Bagobo</h3>
+          <p class="text-xs text-forest-100 mt-1">blablabla</p>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-forest-600 mb-2">Benepisyo sa Kalusugan (PE & Health)</h4>
+            <ul class="text-sm text-forest-800 space-y-2">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>video:</strong></span>
+              </li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-sand-200 text-xs text-forest-600">
+            <strong>Tourism Integration:</strong> blablabla
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- SECTION 4: SUSTAINABLE TOURISM PROMOTION & COMMERCIAL VIDEO SHOWCASE (TLE) -->
+  <section id="commercial" class="py-16 sm:py-24 bg-forest-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="inline-block px-3 py-1 rounded-full bg-terracotta-500/20 border border-terracotta-500/40 text-terracotta-500 text-xs font-bold uppercase tracking-wider mb-3">
+          Bahagi 4 • Technology and Livelihood Education (TLE)
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sand-50">
+          Sustainable Tourism Commercial & Tour Guiding Plan
+        </h2>
+        <p class="text-forest-200 mt-3 leading-relaxed">
+          Panoorin ang aming <strong>1–3 minutong Tourism Video Commercial</strong> na humihikayat sa mga bisita na tuklasin ang ganda, kultura, at eco-wellness activities ng aming napiling lokal na destinasyon.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE COMMERCIAL VIDEO SLOT -->
+      <div class="bg-forest-900/90 border border-forest-700 rounded-3xl p-5 sm:p-8 shadow-2xl mb-12">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 mb-6 border-b border-forest-800">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-terracotta-500 animate-ping"></span>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Commercial Video Showcase (1–3 Mins)</span>
+            </div>
+            <h3 id="videoTitleDisplay" class="font-serif text-xl sm:text-2xl font-bold text-white mt-1">
+              "Tuklasin ang Luntiang Paraiso: Eco-Inclusive Wellness Destination"
+            </h3>
+          </div>
+
+          <!-- Controls to Load Video Easily -->
+          <div class="flex flex-wrap items-center gap-2.5">
+          </div>
+        </div>
+
+        <!-- Collapsible URL Input Bar -->
+        <div id="videoUrlPanel" class="hidden mb-6 bg-forest-950/90 border border-forest-700 rounded-2xl p-4">
+        </div>
+
+        <!-- 16:9 Responsive Video Container -->
+        <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-forest-950 border-2 border-dashed border-forest-700 flex items-center justify-center">
+
+          <!-- YouTube / External Iframe Embed Player -->
+          <iframe id="commercialIframe" class="hidden w-full h-full border-0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- Tour Guiding Plan & Itinerary Highlights -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-forest-900/60 border border-forest-800 rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">blablala</div>
+          <h4 class="font-serif text-lg font-bold text-white mb-2">blablabla</h4>
+          <p class="text-sm text-forest-200 leading-relaxed">
+            blablabalbla
+          </p>
+        </div>
+
+        <div class="bg-forest-900/60 border border-forest-800 rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">blablabal</div>
+          <h4 class="font-serif text-lg font-bold text-white mb-2">blablablba</h4>
+          <p class="text-sm text-forest-200 leading-relaxed">
+            blablabla
+          </p>
+        </div>
+
+        <div class="bg-forest-900/60 border border-forest-800 rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">blabla</div>
+          <h4 class="font-serif text-lg font-bold text-white mb-2">blablabla</h4>
+          <p class="text-sm text-forest-200 leading-relaxed">
+           blabalbblalablabla
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: CLIMATE CHANGE IMPACT & SUSTAINABILITY PLAN (SCIENCE) -->
+  <section id="climate" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mb-12">
+      <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-bold uppercase tracking-wider mb-3">
+        Bahagi 5 • Science
+      </span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-950">
+        Climate Change Impact & Sustainability Action Plan
+      </h2>
+      <p class="text-forest-700 mt-3 leading-relaxed">
+        Pagsusuri sa epekto ng pagbabago ng klima sa likas na yaman ng Pilipinas at mga konkretong solusyong nakabatay sa agham upang mapanatili ang balanse ng kalikasan at kabuhayan.
+      </p>
+    </div>
+
+    <!-- Two-Column Impact vs Solutions -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+      <!-- Climate Change Impacts -->
+      <div class="bg-white border border-sand-200 rounded-3xl p-7 shadow-sm">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest-950">Epekto ng Climate Change sa Destinasyon</h3>
+        </div>
+        <ul class="space-y-4 text-sm text-forest-800">
+          <li class="p-4 rounded-2xl bg-sand-50 border border-sand-200">
+            <strong class="text-forest-950 block mb-1">Matinding Pagbaha at Malalakas na Bagyo</strong>
+            balbalbalbalbablbabablablabla
+          </li>
+          <li class="p-4 rounded-2xl bg-sand-50 border border-sand-200">
+            <strong class="text-forest-950 block mb-1">Pagkawala ng Biodiversity at Coral Bleaching</strong>
+            blablablablabbla
+          </li>
+          <li class="p-4 rounded-2xl bg-sand-50 border border-sand-200">
+            <strong class="text-forest-950 block mb-1">Paghina ng Kabuhayan sa Turismo</strong>
+            blabalblablba
+          </li>
+        </ul>
+      </div>
+
+      <!-- Proposed Scientific & Renewable Solutions -->
+      <div class="bg-forest-900 text-white rounded-3xl p-7 shadow-sm">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-white">Mga Mungkahing Solusyon at Renewable Energy</h3>
+        </div>
+        <ul class="space-y-4 text-sm text-forest-100">
+          <li class="p-4 rounded-2xl bg-forest-800/80 border border-forest-700">
+            <strong class="text-emerald-300 block mb-1">☀️ Solar & Wind Energy Solutions</strong>
+            blablablablablabla
+          </li>
+          <li class="p-4 rounded-2xl bg-forest-800/80 border border-forest-700">
+            <strong class="text-emerald-300 block mb-1">♻️ Sustainable Environmental Practices</strong>
+            blablabl;abla
+          </li>
+          <li class="p-4 rounded-2xl bg-forest-800/80 border border-forest-700">
+            <strong class="text-emerald-300 block mb-1">🌱 Mga Programa sa Pangangalaga ng Kalikasan</strong>
+			blablabblablabla
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Environmental Action Plan Table -->
+    <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-sm">
+      <div class="p-6 sm:p-8 border-b border-sand-200 bg-sand-50">
+        <h3 class="font-serif text-2xl font-bold text-forest-950">Environmental Action Plan / Sustainability Proposal</h3>
+        <p class="text-sm text-forest-700 mt-1">Konkretong plano ng pagkilos para sa lokal na destinasyon at komunidad</p>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-forest-800 text-white text-xs uppercase tracking-wider">
+              <th class="py-4 px-6 font-semibold">Programa / Proyekto</th>
+              <th class="py-4 px-6 font-semibold">Layunin (Science & Eco Goal)</th>
+              <th class="py-4 px-6 font-semibold">Mga Kalahok</th>
+              <th class="py-4 px-6 font-semibold">Inaasahang Resulta</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-sand-200 text-sm text-forest-800">
+            <tr class="hover:bg-sand-50/80">
+              <td class="py-4 px-6 font-semibold text-forest-950">blabla</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+            </tr>
+            <tr class="hover:bg-sand-50/80">
+              <td class="py-4 px-6 font-semibold text-forest-950">blabla</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+            </tr>
+            <tr class="hover:bg-sand-50/80">
+              <td class="py-4 px-6 font-semibold text-forest-950">blabla</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+            </tr>
+            <tr class="hover:bg-sand-50/80">
+              <td class="py-4 px-6 font-semibold text-forest-950">blabla</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+              <td class="py-4 px-6">blablablablbalbalba</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-forest-950 text-forest-200 border-t border-forest-800 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="font-serif font-bold text-xl text-white">Colegio de San Bartolome de Novaliches, Inc.</div>
+          <p class="text-xs text-forest-300 mt-1">
+            Quirino Highway cor. P. Dela Cruz St., San Bartolome, District V, Novaliches, Quezon City
+          </p>
+          <p class="text-xs text-emerald-400 mt-2">
+            Term #2 Interdisciplinary Performance Task • Eco-Inclusive Wellness Tourism Campaign Portfolio
+          </p>
+        </div>
+        <div class="text-xs text-forest-400">
+          Subjects: Filipino • Mathematics • Araling Panlipunan • PE & Health • TLE • Science
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT: Interactive Charts, Filtering & Commercial Video Handler -->
+  <script>
+    // 1. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // 3. Chart Category Filtering
+    function filterCharts(category) {
+      const cards = document.querySelectorAll('.chart-card');
+      const tabs = document.querySelectorAll('.chart-tab');
+
+      tabs.forEach(tab => {
+        if (tab.dataset.filter === category) {
+          tab.classList.remove('bg-sand-100', 'text-forest-800');
+          tab.classList.add('bg-forest-800', 'text-white');
+        } else {
+          tab.classList.add('bg-sand-100', 'text-forest-800');
+          tab.classList.remove('bg-forest-800', 'text-white');
+        }
+      });
+
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // 4. Render All 12 Survey Charts Using Chart.js (Exact Google Forms Data)
+    window.addEventListener('DOMContentLoaded', () => {
+      Chart.defaults.font.family = '"Plus Jakarta Sans", sans-serif';
+      Chart.defaults.color = '#214133';
+
+      const palette = {
+        emerald: '#30654c',
+        forestLight: '#659d80',
+        terracotta: '#d96b43',
+        amber: '#e69d35',
+        sky: '#2b6cb0',
+        purple: '#5b46d6',
+        teal: '#0d9488'
+      };
+
+      // Helper for Pie Charts
+      function createPie(id, labels, data, colors) {
+        new Chart(document.getElementById(id), {
+          type: 'pie',
+          data: {
+            labels: labels,
+            datasets: [{
+              data: data,
+              backgroundColor: colors,
+              borderWidth: 2,
+              borderColor: '#ffffff'
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                position: 'right',
+                labels: { boxWidth: 12, padding: 12, font: { size: 12 } }
+              },
+              tooltip: {
+                callbacks: {
+                  label: (ctx) => {
+                    const val = ctx.raw;
+                    const pct = ((val / 17) * 100).toFixed(1);
+                    return ` ${ctx.label}: ${val} (${pct}%)`;
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+
+      // Helper for Vertical & Horizontal Bar Charts
+      function createBar(id, labels, data, color, horizontal = false) {
+        new Chart(document.getElementById(id), {
+          type: 'bar',
+          data: {
+            labels: labels,
+            datasets: [{
+              label: 'Responses',
+              data: data,
+              backgroundColor: color,
+              borderRadius: 6,
+              maxBarThickness: 34
+            }]
+          },
+          options: {
+            indexAxis: horizontal ? 'y' : 'x',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: (ctx) => {
+                    const val = ctx.raw;
+                    const pct = ((val / 17) * 100).toFixed(1);
+                    return ` ${val} responses (${pct}%)`;
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                grid: { display: horizontal, color: '#ede6d8' },
+                ticks: { precision: 0 }
+              },
+              y: {
+                beginAtZero: true,
+                grid: { display: !horizontal, color: '#ede6d8' },
+                ticks: { precision: 0, font: { size: 11 } }
+              }
+            }
+          }
+        });
+      }
+
+      // Chart 1: SEA Travel (No: 13 [76.5%], Yes: 4 [23.5%])
+      createPie('chartSeaTravel', ['No (76.5%)', 'Yes (23.5%)'], [13, 4], [palette.terracotta, palette.sky]);
+
+      // Chart 2: Travel Interests (Attractions: 9 [52.9%], Food: 4 [23.5%], Culture: 2 [11.8%], Activities: 1 [5.9%], Lahat: 1 [5.9%])
+      createPie(
+        'chartTravelInterests',
+        ['Attractions (52.9%)', 'Food (23.5%)', 'Culture (11.8%)', 'Activities (5.9%)', 'Lahat (5.9%)'],
+        [9, 4, 2, 1, 1],
+        [palette.emerald, palette.terracotta, palette.sky, palette.amber, '#7e22ce']
+      );
+
+      // Chart 3: Attraction Characteristics
+      createBar(
+        'chartAttractionChars',
+        ['Aesthetics/Looks', 'History', 'Architecture', 'Relation to culture', 'Other', 'Food'],
+        [11, 9, 8, 5, 2, 1],
+        palette.purple,
+        true
+      );
+
+      // Chart 4: Travel Activities
+      createBar(
+        'chartTravelActivities',
+        ['Curiosity', 'Exploring traditions', 'Hiking/Mountaineering', 'Sports', 'Other'],
+        [12, 10, 7, 6, 1],
+        palette.emerald,
+        true
+      );
+
+      // Chart 5: Met LGBTQIPA+ (Yes: 10 [58.8%], No: 4 [23.5%], Maybe: 3 [17.6%])
+      createPie('chartLgbtqMet', ['Yes (58.8%)', 'No (23.5%)', 'Maybe (17.6%)'], [10, 4, 3], [palette.sky, palette.terracotta, palette.amber]);
+
+      // Chart 6: Agree Tourism Enjoyed Regardless of Gender (1:1, 2:0, 3:0, 4:2, 5:14)
+      createBar('chartGenderAgree', ['1 (Strongly Disagree)', '2', '3', '4', '5 (Strongly Agree)'], [1, 0, 0, 2, 14], palette.terracotta, false);
+
+      // Chart 7: Staff Respect All Tourists (Yes: 17 [100%], No: 0, Depends: 0)
+      createPie('chartStaffRespect', ['Yes (100%)', 'No (0%)', 'Depends (0%)'], [17, 0, 0], [palette.emerald, palette.terracotta, palette.amber]);
+
+      // Chart 8: Weather Experienced
+      createBar('chartWeatherType', ['Sunny Weather', 'Cloudy Weather', 'Rainy Weather', 'Foggy Weather'], [13, 11, 9, 5], palette.sky, true);
+
+      // Chart 9: Weather Impact Scale (1:2, 2:3, 3:5, 4:5, 5:2)
+      createBar('chartWeatherImpact', ['1 (Minimal)', '2', '3 (Moderate)', '4', '5 (Severe)'], [2, 3, 5, 5, 2], palette.sky, false);
+
+      // Chart 10: Prominent Pollution (Air: 9 [52.9%], Water: 4 [23.5%], Noise: 2 [11.8%], Ground: 2 [11.8%])
+      createPie(
+        'chartPollutionType',
+        ['Air Pollution (52.9%)', 'Water Pollution (23.5%)', 'Noise Pollution (11.8%)', 'Ground Pollution (11.8%)'],
+        [9, 4, 2, 2],
+        [palette.sky, palette.terracotta, palette.amber, palette.emerald]
+      );
+
+      // Chart 11: Pollution Impact Scale (1:0, 2:4, 3:8, 4:2, 5:3)
+      createBar('chartPollutionImpact', ['1 (Minimal)', '2', '3 (Moderate)', '4', '5 (Severe)'], [0, 4, 8, 2, 3], palette.purple, false);
+
+      // Chart 12: Eco-Friendly Practices
+      createBar(
+        'chartEcoPractices',
+        [
+          'Segregating trash in right bin',
+          'Bringing refillable/reusable items',
+          'Bringing a dedicated eco-bag',
+          'Avoiding the use of plastic',
+          'Minimizing single-use items',
+          'Prioritizing electric vehicles',
+          'Other'
+        ],
+        [15, 15, 13, 10, 8, 6, 1],
+        palette.teal,
+        true
+      );
+    });
+  </script>
+</body>
+</html>
